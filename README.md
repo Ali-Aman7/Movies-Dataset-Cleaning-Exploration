@@ -12,5 +12,6 @@ Work completed :
 
 Tools :
 - Python
+- Numpy
 - Pandas
 - Jupyter Notebook
